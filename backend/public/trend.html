@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity Trend - Personal Activity Tracker</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/trend.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="trend-header">
+      <h1>Weekly Trend</h1>
+      <div class="trend-date-range" id="trendDateRange"></div>
+    </div>
+
+    <!-- Chart Container -->
+    <div class="chart-container" id="chartContainer">
+      <div class="loading">Loading chart data...</div>
+    </div>
+
+    <!-- Footer with Monitor Button -->
+    <div class="chart-footer">
+      <button class="nav-button" id="monitorButton">
+        <span>📋</span>
+        <span>Monitor</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="/js/trend.js"></script>
+</body>
+</html>

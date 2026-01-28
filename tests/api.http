@@ -1,0 +1,111 @@
+@baseUrl = http://localhost:3000/api
+
+### Create Walking Activity
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Walking",
+  "duration": 30,
+  "distance": 2.5,
+  "energy_expenditure": 150,
+  "average_heart_rate": 100,
+  "timestamp": "2026-01-28T10:00:00Z"
+}
+
+### Create Running Activity
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Running",
+  "duration": 45,
+  "distance": 5.2,
+  "energy_expenditure": 450,
+  "average_heart_rate": 155,
+  "timestamp": "2026-01-28T14:30:00Z"
+}
+
+### Create Swimming Activity
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Swimming",
+  "duration": 60,
+  "distance": 1.5,
+  "energy_expenditure": 500,
+  "average_heart_rate": 130,
+  "timestamp": "2026-01-27T09:00:00Z"
+}
+
+### Create Hiking Activity
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Hiking",
+  "duration": 90,
+  "distance": 4.0,
+  "energy_expenditure": 600,
+  "average_heart_rate": 110,
+  "timestamp": "2026-01-26T08:00:00Z"
+}
+
+### Create Pickleball Activity (no distance required)
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Pickleball",
+  "duration": 60,
+  "energy_expenditure": 350,
+  "average_heart_rate": 120,
+  "timestamp": "2026-01-25T18:00:00Z"
+}
+
+### Create Tennis Activity
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Tennis",
+  "duration": 75,
+  "distance": 2.0,
+  "energy_expenditure": 480,
+  "average_heart_rate": 140,
+  "timestamp": "2026-01-24T16:00:00Z"
+}
+
+### Create Activity from Today (recent)
+POST {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "type": "Running",
+  "duration": 20,
+  "distance": 2.1,
+  "energy_expenditure": 200,
+  "average_heart_rate": 145
+}
+
+###
+### Get All Activities
+GET {{baseUrl}}/activities
+
+###
+### Get Activities by Date Range (Last 7 days)
+GET {{baseUrl}}/activities/2026-01-22/2026-01-28
+
+###
+### Get Activities by Date Range (Specific range)
+GET {{baseUrl}}/activities/2026-01-25/2026-01-27
+
+###
+### Delete All Activities (requires password)
+DELETE {{baseUrl}}/activities
+Content-Type: application/json
+
+{
+  "password": "admin123"
+}

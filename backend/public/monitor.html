@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity Monitor - Personal Activity Tracker</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>My Activities</h1>
+      <div class="current-date"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <div class="nav-bar">
+      <button class="nav-button" id="trendButton">
+        <span>📊</span>
+        <span>Trend</span>
+      </button>
+    </div>
+
+    <!-- Activities Container -->
+    <div id="activitiesContainer" class="activities-container">
+      <div class="loading">Loading activities...</div>
+    </div>
+
+    <!-- Filter Section -->
+    <div class="filter-section">
+      <h3>Filter by Date Range</h3>
+      <div class="filter-controls">
+        <div class="date-input-group">
+          <label for="startDate">Start Date:</label>
+          <input type="date" id="startDate" />
+        </div>
+        <div class="date-input-group">
+          <label for="endDate">End Date:</label>
+          <input type="date" id="endDate" />
+        </div>
+        <button class="filter-button" id="filterButton">Filter</button>
+        <button class="clear-filter-button" id="clearFilterButton">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/monitor.js"></script>
+</body>
+</html>
